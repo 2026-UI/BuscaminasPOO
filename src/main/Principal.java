@@ -7,6 +7,6 @@ public class Principal {
     public static void main(String[] args) {
         VistaConsola vista = new VistaConsola();
         ControladorJuego controlador = new ControladorJuego(vista);
-        controlador.iniciar();
+        controlador.iniciarJuego();
     }
 }
